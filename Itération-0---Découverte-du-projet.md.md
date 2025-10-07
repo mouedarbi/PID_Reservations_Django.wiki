@@ -1,5 +1,3 @@
-# Itération 0 – Découverte du projet
-
 ## Introduction
 
 ### Présentation du projet

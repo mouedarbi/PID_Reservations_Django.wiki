@@ -113,7 +113,8 @@ Suite à une précédente tentative d’informatisation inaboutie, la société 
 </representations>
 </spectacle>
 …
-</reservations>```
+</reservations>
+```
 
 ## Étude comparative
 

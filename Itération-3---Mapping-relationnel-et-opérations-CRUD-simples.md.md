@@ -1,5 +1,3 @@
-# Itération 3 – Mapping relationnel et opérations CRUD simples
-
 ## Introduction
 
 L’objectif de cette troisième itération consiste à vous inspirer du tutoriel précédent et suivre en parallèle un autre support tel que la documentation officielle du framework afin d’approfondir les notions. Il s’agit d’une mini-phase de travail sur l’autonomie : savoir transposer et adapter les instructions à un nouveau cas.

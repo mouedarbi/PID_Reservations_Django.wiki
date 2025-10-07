@@ -35,8 +35,9 @@ Mais il faut également analyser les use cases en identifiant dans les scénario
 
 Il ressort du diagramme de navigation et de ce scénario le besoin de créer les deux templates et le fragment de page suivants : un formulaire d’inscription, un formulaire de connexion et un menu d’authentification.
 Vous pouvez utiliser des outils de développement rapide d’application (RAD) tels que les nombreux framework HTML/CSS/JS (Bootstrap ou Foundation) disponibles sur le Web pour personnaliser des templates et y intégrer les composants graphiques nécessaires, ainsi que des librairies afin de faciliter la programmation front-end (jQuery).
-
-- (page snippets, forms ou builder)
+•	[https://jquery.com/download/ ](https://jquery.com/download/ )
+•	[https://getbootstrap.com/docs/4.1/examples/ ](https://getbootstrap.com/docs/4.1/examples/ )
+•	[[text](https://bootsnipp.com/)](https://bootsnipp.com/) (page snippets, forms ou builder)
 #### Use case Consulter le catalogue paginé des spectacles
 
 ##### Scénario nominal

@@ -5,6 +5,7 @@ Implémenter les maquettes HTML au moyen de templates et d’un framework HTML/C
 
 Les diagrammes de navigation, issus des use cases, nous permettent d’identifier les écrans (interfaces graphiques, pages web) dont l’application a besoin.
 #### Navigation S’inscrire + Se connecter
+<img width="760" height="461" alt="image" src="https://github.com/user-attachments/assets/27cf70ff-1b59-4e1b-aa9e-e5fde843392c" />
 
 
 Mais il faut également analyser les use cases en identifiant dans les scénarios les composants visuels (titres, texte et images dynamiques, formulaires) et interactifs (boutons, hyperliens) nécessaires.
@@ -13,9 +14,24 @@ Mais il faut également analyser les use cases en identifiant dans les scénario
 #### Use case S’inscrire
 
 ##### Scénario nominal
+| **#** | **Action / Description** |
+|--------|---------------------------|
+| 1 | Un internaute clique sur le lien/bouton **S’inscrire** présent dans l’en-tête de toutes les pages. |
+| 2 | Le système affiche le formulaire d’inscription. |
+| 3 | L’internaute encode :<br> a. un login,<br> b. un mot de passe *(min. 6 caractères, au moins une majuscule et un caractère spécial)*,<br> c. la confirmation du mot de passe,<br> d. son prénom,<br> e. son nom,<br> f. son email,<br> g. sa langue *(choix dans une liste)*. |
+| 4 | De façon asynchrone, le système vérifie :<br> a. La disponibilité du login,<br> b. La validité du mot de passe,<br> c. La correspondance des mots de passe,<br> d. La disponibilité de l’email.<br><br>Un message de notification s’affiche pour chaque cas d’erreur et le bouton **S’inscrire** reste désactivé.<br>Lorsque tous les champs sont validés, le bouton **S’inscrire** est activé. |
+| 5 | L’internaute clique sur le bouton **S’inscrire** après avoir rempli tous les champs de façon adéquate. |
+| 6 | Le système valide les données reçues côté serveur. |
+| 7 | Le système enregistre les données dans la base de données *(table `users`)* :<br> a. Le mot de passe est hashé,<br> b. Le rôle **member** est assigné par défaut. |
+| 8 | Le système envoie un email de confirmation à l’internaute. |
+| 9 | Le système redirige l’internaute vers la page de connexion *(login/mot de passe)* avec un message de confirmation l’invitant à se connecter. |
 
 ##### Scénario alternatif
-
+| **#** | **Action / Description** |
+|--------|---------------------------|
+| 5 | L’internaute clique sur le bouton **S’inscrire** après avoir rempli tous les champs, mais les données n’ont pas pu être validées côté client ou ont été altérées entretemps *(piratage)*. |
+| 6 | Le système invalide les données reçues côté serveur. |
+| 7 | Le système redirige l’internaute vers le formulaire d’inscription avec un message d’erreur reprenant les validations qui ont échoué. |
 
 Il ressort du diagramme de navigation et de ce scénario le besoin de créer les deux templates et le fragment de page suivants : un formulaire d’inscription, un formulaire de connexion et un menu d’authentification.
 Vous pouvez utiliser des outils de développement rapide d’application (RAD) tels que les nombreux framework HTML/CSS/JS (Bootstrap ou Foundation) disponibles sur le Web pour personnaliser des templates et y intégrer les composants graphiques nécessaires, ainsi que des librairies afin de faciliter la programmation front-end (jQuery).
@@ -28,6 +44,7 @@ Vous pouvez utiliser des outils de développement rapide d’application (RAD) t
 
 Il ressort de ce scénario le besoin de créer un template avec un tableau présentant la liste des spectacles.
 Nous pouvons chercher ce composant graphique parmi les ceux de Bootstrap ou utiliser la librairie Datatables qui offre des fonctionnalités supplémentaires (tri, filtre, recherche et pagination) :
+<img width="950" height="431" alt="image" src="https://github.com/user-attachments/assets/b5bc7765-0059-4c82-bfea-2d35b9ff544c" />
 
 ## Écrans et navigation
 

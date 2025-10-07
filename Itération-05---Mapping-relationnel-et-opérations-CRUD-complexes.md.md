@@ -41,24 +41,83 @@ L’objectif de cette quatrième itération consiste à ajouter les fonctionnali
 ## Références
 
 Le tutoriel à suivre et adapter est le roadmap intitulé Backend Kit (chapitres 5 et 6).
-### Routage des requêtes
+###  Routage des requêtes
+
+| **Nom de la route** | **URL**               | **Méthode** | **Description** |
+|----------------------|----------------------|--------------|-----------------|
+| artist.index         | /artist/             | GET          | Affiche tous les artistes |
+| artist.show          | /artist/{id}         | GET          | Affiche l’artiste dont l’id est fourni dans l’URL |
+| artist.create        | /artist/create       | GET          | Affiche un formulaire vide |
+| artist.store         | /artist/             | POST         | Persiste les données du formulaire dans la BD |
+| artist.edit          | /artist/edit/{id}    | GET          | Affiche un formulaire rempli des données de l’artiste dont l’id est fourni dans l’URL |
+| artist.update        | /artist/             | PUT          | Persiste les données du formulaire dans la BD |
+| artist.delete        | /artist/{id}         | DELETE       | Supprime de la BD l’artiste dont l’id est fourni dans l’URL |
+
 
 
 ### Dictionnaire de données
 
 artists
+| **NOM**    | **TYPE (long)** | **DESCRIPTION**        | **CONTRAINTES / RÈGLE DE CALCUL** |
+|-------------|-----------------|------------------------|-----------------------------------|
+| id          | Entier long     | Id de l’artiste        | Clé primaire                     |
+| firstname   | Texte (60)      | Prénom de l’artiste    |                                   |
+| lastname    | Texte (60)      | Nom de l’artiste       |                                   |
 
 types
+| **NOM** | **TYPE (long)** | **DESCRIPTION**                     | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------|-----------------|-------------------------------------|-----------------------------------|
+| id       | Entier long     | Id du type                          | Clé primaire                     |
+| type     | Texte (60)      | Fonction de l’artiste *(métier)*    |                                   |
 
 artist_type
 
+| **NOM**       | **TYPE (long)** | **DESCRIPTION**                         | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------------|-----------------|-----------------------------------------|-----------------------------------|
+| id             | Entier long     | Id de l’artiste                         | Clé primaire                     |
+| artist_id      | Entier long     | Id de l’artiste                         | Clé étrangère                    |
+| type_id        | Entier long     | Id du type d’artiste                    | Clé étrangère                    |
+
 shows
+
+| **NOM**        | **TYPE (long)** | **DESCRIPTION**                   | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------------|-----------------|-----------------------------------|-----------------------------------|
+| id             | Entier long     | Id de l’artiste                   | Clé primaire                     |
+| location_id    | Entier long     | Id du lieu *(locations)*          | Clé étrangère, Null autorisé     |
+| slug           | Texte (60)      | Label court d’identification      | Titre slugifié automatiquement, Unique |
+| title          | Texte (255)     | Titre du spectacle                |                                   |
+| poster_url     | Texte (255)     | URL de l’affiche                  | Null autorisé                    |
+| bookable       | Boolean         | Réservable ou non                 |                                   |
+| price          | Double          | Prix du spectacle                 |                                   |
+| description    | Texte long      | Description du spectacle          |                                   |
+| created_at     | DATE            | Date de création                  | Null autorisé                    |
 
 localities
 
+| **NOM**       | **TYPE (long)** | **DESCRIPTION**                       | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------------|-----------------|---------------------------------------|-----------------------------------|
+| id             | Entier long     | Id de l’artiste                       | Clé primaire                     |
+| postal_code    | Texte (6)       | Code postal                           | Unique                           |
+| locality       | Texte (60)      | Désignation officielle de la localité | Unique                           |
+
 locations
+| **NOM**        | **TYPE (long)** | **DESCRIPTION**                      | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------------|-----------------|--------------------------------------|-----------------------------------|
+| id             | Entier long     | Id de l’artiste                      | Clé primaire                     |
+| locality_id    | Entier long     | Id de la localité *(localities)*     | Clé étrangère, Null autorisé     |
+| slug           | Texte (60)      | Label court d’identification         | Titre slugifié automatiquement, Unique |
+| designation    | Texte (60)      | Désignation officielle du lieu       |                                   |
+| address        | Texte (255)     | Adresse du lieu                      | Null autorisé                    |
+| website        | Texte (255)     | Site Web du lieu                     | Null autorisé                    |
+| phone          | Texte (30)      | Numéro de téléphone du lieu          | Null autorisé                    |
 
 collaborations (artist_type_show)
+
+| **NOM**          | **TYPE (long)** | **DESCRIPTION**                                         | **CONTRAINTES / RÈGLE DE CALCUL** |
+|-------------------|-----------------|---------------------------------------------------------|-----------------------------------|
+| id                | Entier long     | Id de l’artiste                                         | Clé primaire                     |
+| artist_type_id    | Entier long     | Id de l’artiste associé à un type *(fonction)*          | Clé étrangère                    |
+| show_id           | Entier long     | Id du spectacle                                         | Clé étrangère                    |
 
 TODO : Ajouter les autres dictionnaires de données
 ## Modalités

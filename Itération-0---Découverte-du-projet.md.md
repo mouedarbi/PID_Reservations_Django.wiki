@@ -119,13 +119,21 @@ Suite à une précédente tentative d’informatisation inaboutie, la société 
 ## Étude comparative
 
 Une analyse de la concurrence ou une étude comparative des applications qui existent déjà sur le marché permet de comprendre comment ce genre d’application fonctionne. La nouvelle application pourra bénéficier de l’analyse de leurs avantages et inconvénients, et se positionner par rapport au marché, quitte à proposer des améliorations ou des innovations originales. Les critères d’analyse peuvent porter sur le processus de la fonctionnalité elle-même, mais aussi la navigation, la gestion des erreurs, l’accessibilité, l’ergonomie, les technologies utilisées, etc.
+<img width="437" height="510" alt="image" src="https://github.com/user-attachments/assets/623c98b2-102d-4cae-a077-287d7e2addbe" />
+<img width="461" height="509" alt="image" src="https://github.com/user-attachments/assets/ad61510b-ce38-40e4-a5ad-81c825f75a80" />
+<img width="508" height="560" alt="image" src="https://github.com/user-attachments/assets/cfdfd6aa-f4c2-4941-b089-cad327454b56" />
+<img width="532" height="444" alt="image" src="https://github.com/user-attachments/assets/de0de3d7-5255-44c4-aec9-3936051d064c" />
+
+
 
 ## Analyse
 
 ### Diagramme de contexte
+<img width="949" height="510" alt="image" src="https://github.com/user-attachments/assets/51b5f468-61f8-4330-b208-6ab33f74bd31" />
 
 
 ### Cas d’utilisation
+<img width="983" height="930" alt="image" src="https://github.com/user-attachments/assets/ff2e5c43-b9fa-468a-aa95-6f7b838f0c9f" />
 
 
 ### Schéma de base de données
@@ -133,6 +141,7 @@ Une analyse de la concurrence ou une étude comparative des applications qui exi
 Plusieurs talents, des artistes et des techniciens (tables artists, types et artist_type) sont engagés (artist_type_show) en vue de la création d’un spectacle (shows) dans un lieu ou une salle de spectacle (locations).
 Les spectacles (shows) donnent lieu à des représentations (representations) dans le même lieu de création ou dans d’autres salles de spectacles (locations) que les membres (users) peuvent réserver (reservations) en indiquant le nombre de places souhaitées (representation_reservation) et en sélectionnant le tarif adéquat (prices).
 Les membres (users, user_role, roles) peuvent commenter (reviews) le spectacle (shows) auquel ils ont assisté. Tandis que les critiques de presse peuvent envoyer leurs articles critiques sous forme de texte ou de lien. Enfin, les producteurs pourront modérer les commentaires et publier les critiques de presse de ces spectacles.
+<img width="949" height="903" alt="image" src="https://github.com/user-attachments/assets/a74b3d67-52a1-4c4c-aa53-a6bef2118325" />
 
 ### Diagramme de classes participantes
 

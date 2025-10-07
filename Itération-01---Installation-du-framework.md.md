@@ -14,7 +14,8 @@ L’objectif de cette première itération consiste à effectuer les tâches sui
 ## Modalités
 
 Vous devez implémenter l’application en utilisant au choix un des frameworks côté serveur basé sur le langage PHP, Java ou Python : Symfony, Laravel, CakePHP, Spring Boot ou Django. Côté client, la partie statique HTML/CSS sera facilitée par le framework Twitter Bootstrap ou TailwindCSS. Vous pouvez vous limiter à JavaScript avec ou sans la librairie jQuery. Toutefois, l’utilisation d’une librairie frontend telle que React.js, Angular ou Vue.js sera privilégiée. Notez qu’il existe aussi des solutions fullstack telles que Laravel/Livewire (PHP) ou Next.js (JavaScript).
-<img width="406" height="462" alt="{AE796122-C8BE-481E-B9C8-152F4601CF40}" src="https://github.com/user-attachments/assets/d88d3430-23ab-47cb-b8cd-6b72ca4530bd" />
+
+<img align="center" width="406" height="462" alt="{AE796122-C8BE-481E-B9C8-152F4601CF40}" src="https://github.com/user-attachments/assets/d88d3430-23ab-47cb-b8cd-6b72ca4530bd" />
 
 ## Planning
 

@@ -23,23 +23,23 @@ Veuillez mettre en œuvre les fonctionnalités suivantes :
    - a. « liste de produits » *(afficher tous les produits)* ;
    - b. « fiche produit » *(afficher un seul produit avec tous les détails)* ;
    - c. « formulaire nouveau produit »
-- « formulaire modifier un produit »,
+   - d. « formulaire modifier un produit »,
 
-- « formulaire supprimer un produit » (fragment dans la page fiche produit) ;
+   - e.« formulaire supprimer un produit » (fragment dans la page fiche produit) ;
 
-- Implémenter dans un contrôleur les méthodes chargées
+3. Implémenter dans un contrôleur les méthodes chargées
 
-- d’extraire les produits de la table et les afficher dans le template de type liste ;
+   - a. d’extraire les produits de la table et les afficher dans le template de type liste ;
 
-- d’extraire un produit précis de la table et l’afficher dans le template de type fiche ;
+   - b. d’extraire un produit précis de la table et l’afficher dans le template de type fiche ;
 
-- de récupérer, valider les données de formulaire, créer un nouveau produit et l’insérer dans la base de données,
+   - c. de récupérer, valider les données de formulaire, créer un nouveau produit et l’insérer dans la base de données,
 
-- de récupérer, valider les données de formulaire, modifier un produit précis et le mettre à jour dans la base de données,
+   - d. de récupérer, valider les données de formulaire, modifier un produit précis et le mettre à jour dans la base de données,
 
-- de supprimer un produit précis dans la base de données ;
+   - e. de supprimer un produit précis dans la base de données ;
 
-- Définir les routes permettant d’exécuter les opérations CRUD de base (index, show, save, delete, update).
+4. Définir les routes permettant d’exécuter les opérations CRUD de base (index, show, save, delete, update).
 ## Références
 
 Le tutoriel à suivre et adapter est le roadmap intitulé Starter Kit (chapitre 2), ainsi que le roadmap intitulé Backend Kit (chapitre 4).

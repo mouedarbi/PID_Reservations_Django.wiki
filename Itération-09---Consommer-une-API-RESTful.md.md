@@ -1,4 +1,4 @@
-Un exemple d’application double (client + serveur) implémentant les principes d’une API Restful est disponible sur GitHub :[[text](https://github.com/cedryc-ruth/caviste2018.git)](https://github.com/cedryc-ruth/caviste2018.git )
+Un exemple d’application double (client + serveur) implémentant les principes d’une API Restful est disponible sur GitHub :[https://github.com/cedryc-ruth/caviste2018.git](https://github.com/cedryc-ruth/caviste2018.git )
 
 Veuillez utiliser une API publique du type OpenData. Généralement, il suffit de créer un compte pour avoir accès à l’API.
 Exemples d’API :

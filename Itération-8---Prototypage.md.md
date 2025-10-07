@@ -1,5 +1,3 @@
-# Itération 8 – Prototypage
-
 Implémenter les maquettes HTML au moyen de templates et d’un framework HTML/CSS (Bootstrap, Foundation…).
 ## Analyse
 

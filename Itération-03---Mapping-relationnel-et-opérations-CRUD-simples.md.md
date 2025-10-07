@@ -45,12 +45,30 @@ Veuillez mettre en œuvre les fonctionnalités suivantes :
 Le tutoriel à suivre et adapter est le roadmap intitulé Starter Kit (chapitre 2), ainsi que le roadmap intitulé Backend Kit (chapitre 4).
 ### Routage des requêtes
 
+| **Nom de la route** | **URL**               | **Méthode** | **Description** |
+|----------------------|----------------------|--------------|-----------------|
+| artist.index         | /artist/             | GET          | Affiche tous les artistes |
+| artist.show          | /artist/{id}         | GET          | Affiche l’artiste dont l’id est fourni dans l’URL |
+| artist.create        | /artist/create       | GET          | Affiche un formulaire vide |
+| artist.store         | /artist/             | POST         | Persiste les données du formulaire dans la BD |
+| artist.edit          | /artist/edit/{id}    | GET          | Affiche un formulaire rempli des données de l’artiste dont l’id est fourni dans l’URL |
+| artist.update        | /artist/             | PUT          | Persiste les données du formulaire dans la BD |
+| artist.delete        | /artist/{id}         | DELETE       | Supprime de la BD l’artiste dont l’id est fourni dans l’URL |
 
 ### Dictionnaire de données
-
-artists
+Artists
+| **NOM**    | **TYPE (long)** | **DESCRIPTION**        | **CONTRAINTES / RÈGLE DE CALCUL** |
+|-------------|-----------------|------------------------|-----------------------------------|
+| id          | Entier long     | Id de l’artiste        | Clé primaire                     |
+| firstname   | Texte (60)      | Prénom de l’artiste    |                                   |
+| lastname    | Texte (60)      | Nom de l’artiste       |                                   |
 
 types
+
+| **NOM** | **TYPE (long)** | **DESCRIPTION**                     | **CONTRAINTES / RÈGLE DE CALCUL** |
+|----------|-----------------|-------------------------------------|-----------------------------------|
+| id       | Entier long     | Id du type                          | Clé primaire                     |
+| type     | Texte (60)      | Fonction de l’artiste *(métier)*    |                                   |
 ## Planning
 
 L’itération 3 doit faire l’objet d’une remise sur le dépôt de versioning en ligne. Elle peut entièrement être réalisée à domicile.

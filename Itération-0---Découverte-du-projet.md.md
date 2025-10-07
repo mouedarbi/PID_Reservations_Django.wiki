@@ -76,9 +76,11 @@ Le **producteur** est un membre qui pourra consulter des statistiques de vente d
 ### Données initiales
 
 Suite à une précédente tentative d’informatisation inaboutie, la société de production dispose déjà de l’export des données de l’ancienne application sous forme de fichier au format XML. Partant de ce fichier, elle souhaite que vous conceviez une base de données relationnelle.
-`#### Extrait du fichier XML`
+#### Extrait du fichier XML
 
-`<?xml version="1.0" encoding="utf-8"?>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <reservations>
 <lieu id="delvaux">
 <designation>Espace Delvaux / La Vénerie</designation>

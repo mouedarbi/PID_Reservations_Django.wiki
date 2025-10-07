@@ -1,5 +1,3 @@
-# Itération 1 – Installation du framework
-
 ## Introduction
 
 L’objectif de cette première itération consiste à effectuer les tâches suivantes :

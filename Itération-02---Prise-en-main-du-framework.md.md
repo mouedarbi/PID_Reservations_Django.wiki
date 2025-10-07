@@ -16,35 +16,39 @@ Vous devez suivre un tutoriel mettant en œuvre les activités suivantes :
 ## Références
 
 Le tutoriel à suivre est un roadmap intitulé Starter Kit (chapitres 1 à 2).
-Si vous désirez suivre une autre approche, voici une liste non exhaustive de tutoriels classés par langage :
+### 📚 Tutoriels classés par langage
 
-- PHP
+Si vous désirez suivre une autre approche, voici une liste non exhaustive de tutoriels classés par langage :
 
-- Symfony
+---
 
-- (Demo Application)
+#### 🐘 PHP
 
-- Laravel
+- **Symfony**  
+  - [Symfony Demo Application](https://symfony.com/blog/introducing-the-symfony-demo-application)
 
-- (Laracasts « Laravel from scratch »)
+- **Laravel**  
+  - [Laracasts : Laravel from scratch (2017)](https://laracasts.com/series/laravel-from-scratch-2017)  
+  - [Laravel Spark Quickstart (v5.0)](https://spark.laravel.com/docs/5.0/quickstart)
 
-- Spark
+- **CakePHP**  
+  - [CakePHP 5 – Tutoriels et exemples (CMS)](https://book.cakephp.org/5/fr/tutorials-and-examples.html)
 
-- CakePhp
+---
 
-- (CMS)
+#### ☕ Java
 
-- Java
+- **Spring Boot**  
+  - [Spring Boot – Guide officiel (Getting Started)](https://spring.io/guides/gs/spring-boot/)
 
-- SpringBoot
+---
 
-- Python
+#### 🐍 Python
 
-- Django
+- **Django**  
+  - [Django – Premiers pas](https://docs.djangoproject.com/fr/5.1/#index-first-steps)  
+  - [Django – Tutoriel complet](https://docs.djangoproject.com/fr/5.1/intro/)
 
-- (prise en main)
-
-- (tutoriel complet)
 ## Planning
 
 L’itération 2 doit être effectuée de préférence en classe lors de la leçon 2, sinon à domicile. Elle doit faire l’objet d’une remise sur le dépôt de versioning en ligne.

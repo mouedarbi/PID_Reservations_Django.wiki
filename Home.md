@@ -3,6 +3,26 @@
 Bienvenue sur le Wiki du **Projet Réservations**.
 
 ---
+## 📘 Contexte
+
+Dans le cadre de la **formation en Bachelier en Informatique de gestion**, orientation **développement d'applications**, d’une part,  
+et en **BES de Web Developer**, d’autre part, le présent projet s’inscrit dans une double finalité :
+
+- 🎯 **Se former** au développement d’une application Web dynamique au moyen d’outils de développement RAD,  
+  tout en développant une méthodologie professionnelle dans un contexte de travail collaboratif  
+  (travail de groupe et support en classe) ;
+- 🧩 **Se préparer** au **Travail de Fin d’Études (TFE)** en explorant les besoins fonctionnels dans un contexte moins contraignant,  
+  et en développant les compétences adéquates et son autonomie.
+
+---
+
+## 🗂️ Gestion du projet
+
+Ressources recommandées :
+
+- [Gérez votre projet informatique facilement (OpenClassrooms)](https://openclassrooms.com/courses/4192086-gerez-votre-projet-informatique-facilement)
+- [Gérez un projet digital avec une méthodologie en cascade (OpenClassrooms)](https://openclassrooms.com/courses/4296701-gerez-un-projet-digital-avec-une-methodologie-en-cascade)
+- [Initiez-vous à la gestion de projet agile (OpenClassrooms)](https://openclassrooms.com/courses/4507926-initiez-vous-a-la-gestion-de-projet-agile)
 
 ## 📚 Sommaire des Itérations
 

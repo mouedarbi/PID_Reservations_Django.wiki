@@ -1,5 +1,3 @@
-# Itération 4 –Authentification
-
 Cette itération regroupe plusieurs problématiques liées au principe d’authentification :
 
 - L’inscription des membres,

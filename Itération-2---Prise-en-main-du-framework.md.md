@@ -1,5 +1,3 @@
-# Itération 2 – Prise en main du framework
-
 ## Introduction
 
 L’objectif de cette deuxième itération consiste à suivre un tutoriel simple qui permet de découvrir le workflow d’un développement avec framework. Il s’agit d’une mini-phase de formation : savoir suivre des instructions.

@@ -40,10 +40,24 @@ Vous pouvez utiliser des outils de développement rapide d’application (RAD) t
 #### Use case Consulter le catalogue paginé des spectacles
 
 ##### Scénario nominal
-
+| **#** | **Action / Description** |
+|--------|---------------------------|
+| 1 | Un internaute ou un membre clique sur le lien **Catalogue** présent dans le menu, dans l’en-tête de toutes les pages. |
+| 2 | Le système affiche le catalogue présentant la liste des spectacles triés par **titre** et paginés par **10**. |
+| 3 | L’internaute clique sur un des liens du menu de **pagination** pour changer de page. |
+| 4 | Le système affiche les spectacles suivants correspondant à la page demandée. |
+| 5 | L’internaute clique sur un des liens de **tri** *(titre, lieu, réservable, prix)*. |
+| 6 | Le système affiche la première page des spectacles triés selon le critère demandé. |
+| 7 | L’internaute sélectionne un critère parmi les listes déroulantes des formulaires de **filtre** *(lieu, réservable)*. |
+| 8 | Le système affiche la première page des spectacles filtrés selon le critère demandé. |
+| 9 | L’internaute entre un **mot-clé** dans le formulaire de recherche. |
+| 10 | Le système affiche les spectacles correspondants au critère entré. |
+| 11 | L’internaute clique sur un des liens du menu de **pagination** pour changer de page. |
+| 12 | Le système affiche les spectacles suivants ou précédents correspondant à la page demandée, en **conservant les critères de tri, de filtre ou de recherche**. |
 
 Il ressort de ce scénario le besoin de créer un template avec un tableau présentant la liste des spectacles.
 Nous pouvons chercher ce composant graphique parmi les ceux de Bootstrap ou utiliser la librairie Datatables qui offre des fonctionnalités supplémentaires (tri, filtre, recherche et pagination) :
+•	[https://getbootstrap.com/docs/4.1/content/tables/](https://getbootstrap.com/docs/4.1/content/tables/)
 <img width="950" height="431" alt="image" src="https://github.com/user-attachments/assets/b5bc7765-0059-4c82-bfea-2d35b9ff544c" />
 
 ## Écrans et navigation

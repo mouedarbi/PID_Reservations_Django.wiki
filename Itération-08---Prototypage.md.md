@@ -61,27 +61,35 @@ Nous pouvons chercher ce composant graphique parmi les ceux de Bootstrap ou util
 * [https://getbootstrap.com/docs/4.1/content/tables/](https://getbootstrap.com/docs/4.1/content/tables/)
 <img width="950" height="431" alt="image" src="https://github.com/user-attachments/assets/b5bc7765-0059-4c82-bfea-2d35b9ff544c" />
 
+* [https://datatables.net/  ](https://datatables.net/  )
+<img width="1003" height="560" alt="image" src="https://github.com/user-attachments/assets/c4970c9a-f402-45dc-a7c9-68f81b426ebb" />
+
 ## Écrans et navigation
 
 ### Mockups
 
 #### Trame de page principale
-
+<img width="945" height="737" alt="image" src="https://github.com/user-attachments/assets/9984026a-7ef4-475d-b6b3-1b4180c24e6f" />
 
 #### Formulaire d’inscription
 
+<img width="974" height="547" alt="image" src="https://github.com/user-attachments/assets/90b25e48-a405-404e-9317-428795a1470e" />
 
 #### Formulaire de connexion
+<img width="571" height="457" alt="image" src="https://github.com/user-attachments/assets/8bb8033d-3be7-4db1-a045-836909a5b294" />
 
 
 #### Menu d’authentification
 
 Ce menu sera intégré dans l’en-tête de la page d’accueil.
+<img width="962" height="91" alt="image" src="https://github.com/user-attachments/assets/9dbbd154-12c1-4ad3-b791-0725bbe51060" />
 
 #### Catalogue des spectacles
 
 Ce catalogue sera intégré dans la page d’accueil.
+<img width="880" height="393" alt="image" src="https://github.com/user-attachments/assets/2782761e-b436-41ca-9743-5fa39043ef2c" />
 
 #### Menu de navigation
 
 Ce menu sera intégré dans l’en-tête ou dans la sidebar de toutes les pages (sauf administration).
+<img width="941" height="374" alt="image" src="https://github.com/user-attachments/assets/51044e53-c181-44e3-8e85-ff99562b6b44" />

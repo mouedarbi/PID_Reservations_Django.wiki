@@ -15,13 +15,13 @@ Dans une application Web les formulaires permettent d’ajouter et de modifier d
 
 Veuillez mettre en œuvre les fonctionnalités suivantes :
 
-1. - Réaliser le mapping Objet-Relationnel d’une table sans clé étrangère de la base de données conformément au schéma de base de données et à la syntaxe de l’ORM proposé par le framework ;
+1. Réaliser le mapping Objet-Relationnel d’une table sans clé étrangère de la base de données conformément au schéma de base de données et à la syntaxe de l’ORM proposé par le framework ;
 
-- Générer et personnaliser l’entité ou modèle ;
+-- Générer et personnaliser l’entité ou modèle ;
 
-- Générer et personnaliser les jeux de données (fixtures/seeder).
+-- Générer et personnaliser les jeux de données (fixtures/seeder).
 
-- Implémenter, en utilisant la syntaxe du moteur de template, les templates de type
+2. Implémenter, en utilisant la syntaxe du moteur de template, les templates de type
 
 - « liste de produits » (afficher tous les produits),
 
